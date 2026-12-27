@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-27",
+  "title": "Veille du 27/12/2026",
+  "alert": "faible",
+  "essentiel": [],
+  "sections": [
+    {
+      "name": "1. Veille concurrentielle",
+      "items": [
+        {
+          "level": "faible",
+          "title": "Retours de cadeaux : Amazon et Boulanger jusqu'au 31 janvier, Fnac jusqu'au 15",
+          "text": "Selectra (26/12) rappelle qu'Amazon et Boulanger reprennent les cadeaux high-tech jusqu'au 31 janvier 2027 et la Fnac jusqu'au 15 janvier, avec des exclusions propres à chaque enseigne (marketplace exclue). Aucune loi n'oblige à reprendre un produit qui fonctionne.",
+          "action": "Vérifier que la politique de retour du magasin est claire à l'accueil et alignée face à ces délais concurrents.",
+          "sources": [
+            {
+              "label": "Selectra",
+              "url": "https://selectra.info/telecom/actualites/marche/retour-cadeau-noel-2026-amazon-fnac-boulanger"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "2. Veille sectorielle / marché",
+      "items": []
+    },
+    {
+      "name": "3. Veille technologique",
+      "items": []
+    },
+    {
+      "name": "4. Veille réglementaire et juridique",
+      "items": []
+    },
+    {
+      "name": "5. Veille économique et financière",
+      "items": []
+    }
+  ],
+  "window": "Fenêtre couverte : du 26/12/2026 6h au 27/12/2026 6h (heure de Paris)."
+}
