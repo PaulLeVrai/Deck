@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-29",
+  "title": "Veille du 29/12/2026",
+  "alert": "moyenne",
+  "essentiel": [
+    {
+      "level": "moyenne",
+      "text": "Boulanger propose jusqu'à 15 % sur le gros électroménager en lot jusqu'au 26 janvier.",
+      "impact": "Pression prix sur les ventes de packs gros électro avant les soldes : vérifier notre positionnement."
+    }
+  ],
+  "sections": [
+    {
+      "name": "1. Veille concurrentielle",
+      "items": [
+        {
+          "level": "moyenne",
+          "title": "Boulanger lance « Jours Électro » avant les soldes",
+          "text": "Depuis le 28/12 et jusqu'au 26 janvier, Boulanger offre jusqu'à 15 % sur le gros électroménager selon le nombre d'articles : 5 % dès 2 produits et 700 €, 10 % dès 3 produits et 1 000 €, 15 % dès 4 produits et 1 200 €. Les soldes d'hiver débutent le 6 janvier et durent 5 semaines.",
+          "action": "Comparer nos prix sur les packs gros électro (cuisine, lavage) et préparer un argumentaire prix face aux remises cumulées.",
+          "sources": [
+            {
+              "label": "Labo Maison",
+              "url": "https://labomaison.com/gros-electro/boulanger-nattend-pas-les-soldes-dhiver-pour-lancer-ses-promotions-sur-lelectromenager/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "2. Veille sectorielle / marché",
+      "items": []
+    },
+    {
+      "name": "3. Veille technologique",
+      "items": []
+    },
+    {
+      "name": "4. Veille réglementaire et juridique",
+      "items": []
+    },
+    {
+      "name": "5. Veille économique et financière",
+      "items": []
+    }
+  ],
+  "window": "Fenêtre couverte : du 28/12/2026 6h au 29/12/2026 6h (heure de Paris)."
+}
