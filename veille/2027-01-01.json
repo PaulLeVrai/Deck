@@ -1,0 +1,48 @@
+{
+  "date": "2027-01-01",
+  "title": "Veille du 01/01/2027",
+  "alert": "moyenne",
+  "essentiel": [
+    {
+      "level": "moyenne",
+      "text": "Depuis le 1er janvier, les règles d'écoconception sur l'électroménager et les smartphones peuvent être contrôlées et sanctionnées en magasin.",
+      "impact": "Contrôler étiquettes énergie et informations produit en rayon."
+    }
+  ],
+  "sections": [
+    {
+      "name": "1. Veille concurrentielle",
+      "items": []
+    },
+    {
+      "name": "2. Veille sectorielle / marché",
+      "items": []
+    },
+    {
+      "name": "3. Veille technologique",
+      "items": []
+    },
+    {
+      "name": "4. Veille réglementaire et juridique",
+      "items": [
+        {
+          "level": "moyenne",
+          "title": "Écoconception : contrôles renforcés dès le 1er janvier",
+          "text": "Le décret n° 2026-1340 (JO du 31/12) permet aux agents habilités de contrôler et sanctionner fabricants, distributeurs et vendeurs, y compris en ligne, sur les règles européennes d'écoconception. Sont visés notamment réfrigérateurs, lave-linge, lave-vaisselle, sèche-linge, smartphones, tablettes, chargeurs et câbles USB-C ; aucun appareil n'est retiré de la vente.",
+          "action": "Vérifier l'affichage des étiquettes énergie et des infos de réparabilité en rayon et en ligne.",
+          "sources": [
+            {
+              "label": "Économie Matin",
+              "url": "https://www.economiematin.fr/ecoconception-electromenager-smartphones-controles-janvier-2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "5. Veille économique et financière",
+      "items": []
+    }
+  ],
+  "window": "Fenêtre couverte : du 31/12/2026 6h au 01/01/2027 6h (heure de Paris)."
+}
