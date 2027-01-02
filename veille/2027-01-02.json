@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "title": "Veille du 26/12/2026",
+  "date": "2027-01-02",
+  "title": "Veille du 02/01/2027",
   "alert": "faible",
   "essentiel": [],
   "sections": [
@@ -25,5 +25,5 @@
       "items": []
     }
   ],
-  "window": "Fenêtre couverte : du 25/12/2026 6h au 26/12/2026 6h (heure de Paris)."
+  "window": "Fenêtre couverte : du 01/01/2027 6h au 02/01/2027 6h (heure de Paris)."
 }
